@@ -1,8 +1,6 @@
 ---
 content_type: page
 description: This section contains essay prompts for the Investigative Essay.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 parent_title: Assignments 8-15

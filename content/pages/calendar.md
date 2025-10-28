@@ -1,8 +1,6 @@
 ---
 content_type: page
 description: This section contains course topics and key dates for the course.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Calendar
@@ -490,7 +488,7 @@ Begin to prepare portfolios
 24
 {{< tdclose >}}
 {{< tdopen >}}
-Guest speaker: [Amanda Gefter](http://www.amandagefter.com/bio)
+Guest speaker: {{% resource_link "d08c00e3-3ac2-4a3d-9425-3029b8531fed" "Amanda Gefter" %}}
 {{< tdclose >}}
 {{< tdopen >}}
 

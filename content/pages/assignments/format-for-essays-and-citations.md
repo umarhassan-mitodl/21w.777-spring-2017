@@ -2,8 +2,6 @@
 content_type: page
 description: This section explains the formatting for essays and how to properly cite
   sources.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 ocw_type: CourseSection
@@ -65,7 +63,7 @@ With either style, work important sources’ names into your text (not in parent
 
 **Modified _Nature_ reference style**
 
-These are the key elements of _[Nature](http://www.nature.com/nature/authors/gta/index.html?foxtrotcallback=true#a5.4)_ style.
+These are the key elements of _{{% resource_link "3169794f-36bf-42dd-9ab4-3c2af18ad19c" "Nature" %}}_ style.
 
 1.  References—in the listing that appears at the end of your essay—are each numbered, ordered sequentially as they appear in your text, tables, boxes, or figure captions.
 2.  When cited in the text, reference numbers are superscript, not in brackets unless they are likely to be confused with a superscript number. Each source is assigned one number; each time you draw on that source, use the same superscript number, like this.{{< sup "1" >}}
